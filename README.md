@@ -36,7 +36,7 @@ Attribute Based Access Control (ABAC) is a policy model where access decisions a
 ## Software Libraries
 
 - [Casbin](https://casbin.org/) An authorization library that supports access control models like ACL, RBAC, ABAC for Golang, Java, C/C++, Node.js, Javascript, PHP, Laravel, Python, .NET (C#), Delphi, Rust, Ruby, Swift (Objective-C), Lua (OpenResty), Dart (Flutter) and Elixir
-- [Strig](https://github.com/The-Hades-Organization/Strig) - Embedded authorization engine for Rust supporting RBAC, ABAC and ReBAC, with bindings for Node.js, Python, Go and the JVM.
+- [Strig](https://github.com/The-Hades-Organization/Strig) - Embedded authorization engine for Rust supporting RBAC, ABAC and ReBAC, with bindings for Node.js, Python and Go.
 
 ## Standards
 
